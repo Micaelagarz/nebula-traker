@@ -1,8 +1,16 @@
-NEBULA TRAKER - METRICS
+========================================
+        NEBULA TRAKER - METRICS
+========================================
 
-Total tasks: 4
-Completed tasks: 1
-In progress tasks: 1
-Pending tasks: 2
-Completion rate: 25%
-Hours logged: 6.5h
+[ TASK BREAKDOWN ]
+- Total tasks       : 4
+- Completed         : 1
+- In progress       : 1
+- Pending           : 2
+
+----------------------------------------
+
+[ PRODUCTIVITY SUMMARY ]
+- Completion rate   : 25%
+- Hours logged      : 6.5h
+========================================
