@@ -1,0 +1,1 @@
+Nebula Traker: gestor de tareas diarias y seguimiento de métricas de productividad.
