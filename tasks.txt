@@ -1,6 +1,6 @@
 NEBULA TRAKER - TASK LIST
 
-1. Set up initial repository structure | Status: Complted
+1. Set up initial repository structure | Status: Completed
 2. Design daily metrics dashboard      | Status: In Progress
 3. Add user authentication flow        | Status: Pending
 4. Export weekly productivity report   | Status: Pending
